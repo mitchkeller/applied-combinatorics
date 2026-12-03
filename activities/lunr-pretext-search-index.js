@@ -772,7 +772,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "9.2",
   "title": "Nonhomogeneous Advancement Operator Equations",
-  "body": " Nonhomogeneous Advancement Operator Equations   Let's make a bit more complicated.    Find a particular solution of .      Write the general solution of .      Describe how you would change your work in if the advancement operator equation were . (You don't have to go through all the steps.)    Now for interference between and .    Predict what will happen if you try as a particular solution of . Why is this the case?      Find a particular solution of .      Find a particular solution of . (Think about what's on the left-hand side and what it will do to your proposed before trying to find constant(s).)      Find a particular solution of .      Find a particular solution of .      Find the general solution of .    "
+  "body": " Nonhomogeneous Advancement Operator Equations   Let's make a bit more complicated.    Find a particular solution of .    Try . We then find From this we see that we need , or . We also need , so . Continuing to match coefficients, we find or . We also have , so and . Thus, .      Write the general solution of .    The homogeneous solution is . Adding that to from the previous exercise gives .      Describe how you would change your work in if the advancement operator equation were . (You don't have to go through all the steps.)    You'd have to apply the advancement operator before finding the constants. The general solution would also have a term in it.    Now for interference between and .    Predict what will happen if you try as a particular solution of . Why is this the case?    You'll not have any success, since when you apply to , you're going to get instead of .      Find a particular solution of .    We saw last time that applying to will leave us with a term. Let's try . We have Thus, we take and have .      Find a particular solution of . (Think about what's on the left-hand side and what it will do to your proposed before trying to find constant(s).)    Trying is not going to work, since the in will turn it into a term with no factor of . Starting with an term is good, but we have to be careful. If we just do , we're going to be stuck like we were in an earlier problem. Thus, let's go with . . We thus need , so . We need , so .      Find a particular solution of .    We try . Applying the advancement operator polynomial to this, we get . We need this to equal , which leads us to the equations , and . Thus, we have .      Find a particular solution of .    We try , since lower powers of will be annihilated by here and we need an term to be able to reduce to having after applying twice. Applying , we have , so we need , , and . Thus, we have .      Find the general solution of .    The corresponding homogeneous solution is , which gives us .    "
 },
 {
   "id": "ws-recurrence-nonhomog-multiterm",
@@ -781,7 +781,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.1",
   "title": "",
-  "body": "  Find a particular solution of .   "
+  "body": "  Find a particular solution of .    Try . We then find From this we see that we need , or . We also need , so . Continuing to match coefficients, we find or . We also have , so and . Thus, .   "
 },
 {
   "id": "ws-recurrence-nonhomog-4",
@@ -790,7 +790,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.2",
   "title": "",
-  "body": "  Write the general solution of .   "
+  "body": "  Write the general solution of .    The homogeneous solution is . Adding that to from the previous exercise gives .   "
 },
 {
   "id": "ws-recurrence-nonhomog-5",
@@ -799,7 +799,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.3",
   "title": "",
-  "body": "  Describe how you would change your work in if the advancement operator equation were . (You don't have to go through all the steps.)   "
+  "body": "  Describe how you would change your work in if the advancement operator equation were . (You don't have to go through all the steps.)    You'd have to apply the advancement operator before finding the constants. The general solution would also have a term in it.   "
 },
 {
   "id": "ws-recurrence-nonhomog-7",
@@ -808,7 +808,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.4",
   "title": "",
-  "body": "  Predict what will happen if you try as a particular solution of . Why is this the case?   "
+  "body": "  Predict what will happen if you try as a particular solution of . Why is this the case?    You'll not have any success, since when you apply to , you're going to get instead of .   "
 },
 {
   "id": "ws-recurrence-nonhomog-8",
@@ -817,7 +817,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.5",
   "title": "",
-  "body": "  Find a particular solution of .   "
+  "body": "  Find a particular solution of .    We saw last time that applying to will leave us with a term. Let's try . We have Thus, we take and have .   "
 },
 {
   "id": "ws-recurrence-nonhomog-9",
@@ -826,7 +826,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.6",
   "title": "",
-  "body": "  Find a particular solution of . (Think about what's on the left-hand side and what it will do to your proposed before trying to find constant(s).)   "
+  "body": "  Find a particular solution of . (Think about what's on the left-hand side and what it will do to your proposed before trying to find constant(s).)    Trying is not going to work, since the in will turn it into a term with no factor of . Starting with an term is good, but we have to be careful. If we just do , we're going to be stuck like we were in an earlier problem. Thus, let's go with . . We thus need , so . We need , so .   "
 },
 {
   "id": "ws-recurrence-nonhomog-10",
@@ -835,7 +835,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.7",
   "title": "",
-  "body": "  Find a particular solution of .   "
+  "body": "  Find a particular solution of .    We try . Applying the advancement operator polynomial to this, we get . We need this to equal , which leads us to the equations , and . Thus, we have .   "
 },
 {
   "id": "ws-recurrence-nonhomog-11",
@@ -844,7 +844,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.8",
   "title": "",
-  "body": "  Find a particular solution of .   "
+  "body": "  Find a particular solution of .    We try , since lower powers of will be annihilated by here and we need an term to be able to reduce to having after applying twice. Applying , we have , so we need , , and . Thus, we have .   "
 },
 {
   "id": "ws-recurrence-nonhomog-12",
@@ -853,7 +853,7 @@ var ptx_lunr_docs = [
   "type": "Problem",
   "number": "9.2.9",
   "title": "",
-  "body": "  Find the general solution of .   "
+  "body": "  Find the general solution of .    The corresponding homogeneous solution is , which gives us .   "
 }
 ]
 
